@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +x \"/Users/tyresechatman/leverage tool/setup.sh\")"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+# Credentials — never commit these
+.env
+
+# Generated data
+data/
+outputs/
+*.db
+*.log
+leverage.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+venv/
+.venv/
+
+# Playwright session (contains your Google login cookies)
+data/browser_session/
